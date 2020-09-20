@@ -1,1 +1,0 @@
-here we will tell you how to customize the moga theme
